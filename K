@@ -1,0 +1,7 @@
+index.html
+style.css
+about.html
+courses.html
+teachers.html
+news.html
+contact.html
